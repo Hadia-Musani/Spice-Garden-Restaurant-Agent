@@ -1,0 +1,70 @@
+
+{
+  "restaurant": {
+    "name": "Spice Garden Restaurant",
+    "location": "Karachi, Pakistan",
+    "cuisine": ["Pakistani", "Continental"],
+    "opening_hours": {
+      "every_day": {
+        "open": "12:00",
+        "close": "23:00"
+      }
+    }
+  },
+  "menu": [
+    {"name": "Chicken Biryani", "category": "Rice", "price": 450},
+    {"name": "Beef Biryani", "category": "Rice", "price": 550},
+    {"name": "Chicken Karahi", "category": "Main Course", "price": 1200},
+    {"name": "Chicken Handi", "category": "Main Course", "price": 1350},
+    {"name": "Beef Seekh Kebab (2 pcs)", "category": "BBQ", "price": 500},
+    {"name": "Chicken Tikka", "category": "BBQ", "price": 600},
+    {"name": "Zinger Burger", "category": "Fast Food", "price": 650},
+    {"name": "Club Sandwich", "category": "Fast Food", "price": 550},
+    {"name": "French Fries", "category": "Sides", "price": 250},
+    {"name": "Chocolate Brownie", "category": "Dessert", "price": 300},
+    {"name": "Fresh Lime", "category": "Drinks", "price": 180},
+    {"name": "Mineral Water", "category": "Drinks", "price": 100}
+  ],
+  "tables": [
+    {"table_no": "T1", "seats": 2},
+    {"table_no": "T2", "seats": 2},
+    {"table_no": "T3", "seats": 4},
+    {"table_no": "T4", "seats": 4},
+    {"table_no": "T5", "seats": 6},
+    {"table_no": "T6", "seats": 8}
+  ],
+  "reservations": {
+    "duration_minutes": 90,
+    "minimum_party_size": 1,
+    "maximum_party_size": 8,
+    "rules": [
+      "Each reservation occupies one table for 90 minutes.",
+      "Overlapping reservations cannot use the same table.",
+      "Select the smallest available table with enough seats.",
+      "Reservations must fit within opening hours."
+    ]
+  },
+  "delivery": {
+    "minimum_order": 500,
+    "estimated_time": "40-60 minutes",
+    "areas": [
+      {"name": "Gulshan-e-Iqbal", "fee": 100},
+      {"name": "Johar", "fee": 120},
+      {"name": "PECHS", "fee": 150},
+      {"name": "Bahadurabad", "fee": 120},
+      {"name": "DHA Phase 2", "fee": 180}
+    ]
+  },
+  "policies": {
+    "currency": "PKR",
+    "tax": "Included in menu prices",
+    "delivery_fee": "Added separately",
+    "order_confirmation": "Customer confirmation is required before saving an order.",
+    "delivery_information": [
+      "Customer name, email and complete address are required.",
+      "Orders are accepted only in listed delivery areas.",
+      "Estimated delivery time is 40-60 minutes."
+    ],
+    "unknown_information": "If information is not available in this knowledge base, do not invent an answer. Politely tell the customer that the information is unavailable."
+  }
+}
